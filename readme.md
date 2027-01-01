@@ -1,3 +1,8 @@
+> [!WARNING]
+> **proton-io is deprecated and no longer maintained.** It can still be installed from [npm](https://www.npmjs.com/package/proton-io), but it gets no more updates.
+>
+> **proton-io artık geliştirilmiyor.** [npm](https://www.npmjs.com/package/proton-io) üzerinden kurulabilir ama yeni sürüm çıkmayacak.
+
 [![NPM](https://nodei.co/npm/proton-io.png?downloads=true&downloadRank=true&stars=true)](https://npmjs.com/package/proton-io/)
 [![NPM](https://img.shields.io/npm/v/proton-io.svg?maxAge=3600)](https://npmjs.com/package/proton-io/)
 [![NPM](https://img.shields.io/npm/dt/proton-io?maxAge=3600)](https://npmjs.com/package/proton-io/)
